@@ -1,0 +1,13 @@
+package id.go.bengkaliskab.diskominfotik.agussalim.kabkotaretrofitapp.response
+
+import com.google.gson.annotations.SerializedName
+import id.go.bengkaliskab.diskominfotik.agussalim.kabkotaretrofitapp.model.KabKotaItem
+
+data class KabKotaResponse(
+
+    @field:SerializedName("data")
+    val data: List<KabKotaItem>,
+
+    @field:SerializedName("message")
+    val message: String
+)
